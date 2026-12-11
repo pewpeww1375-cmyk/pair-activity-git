@@ -1,33 +1,106 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Pair Activity – GitHub Collaboration</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pair Activity - GitHub Collaboration</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: Arial, sans-serif;
       text-align: center;
-      background-color: #f4f4f4;
-      margin: 40px;
+      background: linear-gradient(135deg, #e0ecff, #f4f4f4);
+      margin: 0;
+      padding: 40px 20px;
+      min-height: 100vh;
+      color: #24292f;
+      line-height: 1.6;
     }
+
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
     h1 {
       color: #0969da;
+      margin-top: 0;
+      padding-bottom: 15px;
+      border-bottom: 3px solid #0969da;
     }
+
+    h2 {
+      color: #24292f;
+      margin-top: 30px;
+    }
+
+    .member {
+      background-color: #f0f6ff;
+      border-left: 4px solid #0969da;
+      padding: 10px 15px;
+      margin: 10px auto;
+      max-width: 400px;
+      border-radius: 6px;
+    }
+
     a {
       color: #0969da;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #0969da;
+      color: white;
+      padding: 12px 24px;
+      margin: 8px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .btn:hover {
+      background-color: #054da7;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #777;
     }
   </style>
 </head>
 <body>
 
-  <h1>Pair Activity – GitHub Collaboration</h1>
+  <div class="container">
 
-  <h2>Group Members</h2>
-  <p>Pajimulin, Stephanie D. </p>
-  <p>Miguel, Tyron Dywne C. </p>
+    <h1>Pair Activity – GitHub Collaboration</h1>
 
-  <h2>About This Page</h2>
-  <p>This webpage made for our integrative programming git collaboration activity.</p>
+    <h2>Group Members</h2>
+    <p class="member">Pajimulin, Stephanie D.</p>
+    <p class="member">Miguel, Tyron Dywne C.</p>
 
+    <h2>About This Page</h2>
+    <p>This webpage made for our integrative programming git collaboration activity.</p>
+
+    <h2>Profiles</h2>
+    <a class="btn" href="stephanie-pajimulin-profile.html">Stephanie D. Pajimulin</a>
+    <br>
+    <a class="btn" href="tyron-miguel-profile.html">Tyron C. Miguel</a>
+
+    <footer>
+      <p>Integrative Programming - GitHub Collaboration Activity</p>
+    </footer>
+
+  </div>
 
 </body>
 </html>
